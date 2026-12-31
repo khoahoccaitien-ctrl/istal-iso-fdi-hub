@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viện ISTAL — Cổng Tri thức ISO 9001/22000, Kiến trúc sư AI Agent &amp; Pháp lý FDI</title>
+  <meta name="description" content="Hệ thống bài viết chuyên sâu, chuẩn SEO thời sự 2026-2027 về Tư vấn ISO, Đánh giá nhà xưởng, AI Agent doanh nghiệp và Tư vấn Luật FDI từ 10 triệu của Viện Khoa học Công nghệ và Pháp luật (ISTAL) — TS. Luật sư Nguyễn Hoàng Thanh Lam. Zalo 0965498222.">
+  <meta name="robots" content="index, follow">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; line-height: 1.65; }
+    header { background: #091226; color: #fff; padding: 1.4rem 5vw; border-bottom: 3px solid #eab308; }
+    header h1 { margin: 0; font-size: 1.45rem; color: #fde047; }
+    header p { margin: 0.35rem 0 0; color: #cbd5e1; font-size: 0.92rem; }
+    main { max-width: 1020px; margin: 2rem auto; padding: 0 4vw; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.25rem; box-shadow: 0 6px 20px rgba(15,23,42,.05); }
+    .badge { display: inline-block; background: #e0f2fe; color: #091226; font-weight: 700; font-size: 0.78rem; padding: 0.2rem 0.6rem; border-radius: 6px; }
+    .cta { background: #091226; color: #fff; padding: 1.5rem; border-radius: 14px; margin-bottom: 2rem; border-left: 6px solid #eab308; }
+    .cta a { color: #fde047; font-weight: 800; }
+    a { color: #0f4c81; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VIỆN KHOA HỌC CÔNG NGHỆ VÀ PHÁP LUẬT (ISTAL — GCN: 641/ĐK-KHCN)</h1>
+    <p>TS. Kinh tế Chính trị - Luật sư Nguyễn Hoàng Thanh Lam • Tòa nhà ISTAL, Khu nhà ở Minh Ân, Xã Xuân Thới Sơn, TP. Hồ Chí Minh</p>
+  </header>
+  <main>
+    <div class="cta">
+      <strong>Kết nối trực tiếp Văn phòng Viện ISTAL 24/7:</strong><br>
+      📲 Zalo Tư vấn ISO / AI Agent / Luật sư FDI: <a href="https://zalo.me/0965498222" target="_blank" rel="noopener">0965.498.222</a> | ✉️ Email: <a href="mailto:khoahoccaitien@gmail.com">khoahoccaitien@gmail.com</a> | 🌐 Trang chủ: <a href="https://khoahocvaphapluat.vn" target="_blank" rel="noopener">khoahocvaphapluat.vn</a>
+    </div>
+    <h2>Bài viết Nghiên cứu, Chuẩn hóa &amp; Thời sự Mới nhất</h2>
+    <div id="feed" class="grid">Đang tải danh sách bài viết chuyên đề...</div>
+  </main>
+  <script>
+    fetch('./articles.json').then(r => r.json()).then(rows => {
+      const box = document.getElementById('feed');
+      box.innerHTML = (rows || []).map(a => `
+        <article class="card">
+          <span class="badge">${a.pillar} • ${a.auditScore}/100</span>
+          <h3><a href="./bai-viet/${a.slug}.html">${a.title}</a></h3>
+          <p>${a.summary}</p>
+          <p><small>Từ khóa: <strong>${a.focusKeyword}</strong></small></p>
+          <a href="./bai-viet/${a.slug}.html">Đọc toàn văn →</a>
+        </article>`).join('') || '<p>Chưa có bài viết.</p>';
+    }).catch(() => { document.getElementById('feed').innerHTML = '<p>Liên hệ Zalo 0965.498.222 để nhận tài liệu mới nhất.</p>'; });
+  </script>
+</body>
+</html>

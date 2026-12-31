@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khoahoccaitien-ctrl.github.io/istal-iso-fdi-hub/sitemap.xml
